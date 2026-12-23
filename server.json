@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.docket/gsa-advantage-pricing-mcp",
+  "description": "GovCon procurement intelligence MCP server: live GSA Advantage! catalog pricing, FAR 25.003 TAA / NDAA 889 / BAA compliance checks, GSA CALC+ v3 full-population labor percentiles, and USASpending.gov contract awards.",
+  "version": "3.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://docket--gsa-advantage-pricing-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_TOKEN>",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}
